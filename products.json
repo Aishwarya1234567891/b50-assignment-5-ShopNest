@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "price": 129.99,
+    "originalPrice": 179.99,
+    "rating": 4.8,
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch Series 5",
+    "category": "Electronics",
+    "price": 149.00,
+    "originalPrice": 199.00,
+    "rating": 4.6,
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Compact Keyboard",
+    "category": "Electronics",
+    "price": 89.50,
+    "originalPrice": 119.00,
+    "rating": 4.7,
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 69.99,
+    "originalPrice": 94.99,
+    "rating": 4.5,
+    "imageUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Classic Heavyweight Cotton Hoodie",
+    "category": "Clothing",
+    "price": 44.99,
+    "originalPrice": 65.00,
+    "rating": 4.5,
+    "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Tailored Oxford Button-Down Shirt",
+    "category": "Clothing",
+    "price": 39.95,
+    "originalPrice": 54.00,
+    "rating": 4.4,
+    "imageUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Everyday Stretch Chino Trousers",
+    "category": "Clothing",
+    "price": 52.00,
+    "originalPrice": 72.00,
+    "rating": 4.3,
+    "imageUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Relaxed Denim Trucker Jacket",
+    "category": "Clothing",
+    "price": 78.00,
+    "originalPrice": 105.00,
+    "rating": 4.6,
+    "imageUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 9,
+    "name": "AirStride Running Sneakers",
+    "category": "Footwear",
+    "price": 94.99,
+    "originalPrice": 125.00,
+    "rating": 4.7,
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Urban Canvas Low-Top Shoes",
+    "category": "Footwear",
+    "price": 59.00,
+    "originalPrice": 79.00,
+    "rating": 4.5,
+    "imageUrl": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 11,
+    "name": "TrailGrip All-Terrain Boots",
+    "category": "Footwear",
+    "price": 114.50,
+    "originalPrice": 145.00,
+    "rating": 4.6,
+    "imageUrl": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 12,
+    "name": "CloudStep Slip-On Loafers",
+    "category": "Footwear",
+    "price": 67.50,
+    "originalPrice": 89.00,
+    "rating": 4.4,
+    "imageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 13,
+    "name": "JavaScript: The Definitive Guide",
+    "category": "Books",
+    "price": 49.99,
+    "originalPrice": 69.99,
+    "rating": 4.9,
+    "imageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Clean Code & Software Craftsmanship",
+    "category": "Books",
+    "price": 38.50,
+    "originalPrice": 50.00,
+    "rating": 4.8,
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Atomic Habits & Daily Systems",
+    "category": "Books",
+    "price": 21.99,
+    "originalPrice": 29.99,
+    "rating": 4.7,
+    "imageUrl": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 16,
+    "name": "Designing Data-Intensive Systems",
+    "category": "Books",
+    "price": 54.00,
+    "originalPrice": 72.00,
+    "rating": 4.9,
+    "imageUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=80"
+  }
+]
